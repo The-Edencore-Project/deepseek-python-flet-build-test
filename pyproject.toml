@@ -1,0 +1,12 @@
+[project]
+name = "myfletapp"
+version = "0.1.0"
+description = "A minimal Flet app."
+requires-python = ">=3.9"
+dependencies = ["flet"]
+
+[tool.flet]
+org = "com.example"
+product = "MyFletApp"
+company = "Example"
+copyright = "Copyright (C) 2026 Example"
